@@ -7,3 +7,15 @@ coco & k
 - dev 브랜치를 생성
 - [upstream](https://github.com/codesquad-members-2021/java-was)에는 dev 브랜치를 pull request 보낸다.
 - 우리들끼리는 branch를 만들고, dev로 pull request를 한다
+
+## 학습 목표
+
+- [ ] HTTP에서 GET/POST로 데이터를 전달하는 방법을 이해한다.
+- [ ] HTTP의 Request Line의 구조를 이해한다.
+- [ ] HTTP의 Status Line의 구조를 이해한다.
+- [ ] HTTP의 Status Code를 이해한다.
+- [ ] HTTP의 302 status code와 redirect 의미를 이해한다.
+- [ ] HTTP의 요청 Header, Body를 이해한다.
+- [ ] HTTP의 응답 Header, Body를 이해한다.
+- [ ] 웹 클라이언트와 서버 사이에 쿠키를 전달하는 방법을 이해한다.(Set-Cookie, Cookie)
+- [ ] 멀티 쓰레드 프로그래밍을 이해한다.
