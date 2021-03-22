@@ -8,6 +8,8 @@ coco & k
 - [upstream](https://github.com/codesquad-members-2021/java-was)에는 dev 브랜치를 pull request 보낸다.
 - 우리들끼리는 branch를 만들고, dev로 pull request를 한다
 
+[GitHub flow](https://guides.github.com/introduction/flow/)
+
 ## 학습 목표
 
 - [ ] HTTP에서 GET/POST로 데이터를 전달하는 방법을 이해한다.
