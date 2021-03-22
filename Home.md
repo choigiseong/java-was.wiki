@@ -6,7 +6,8 @@ coco & k
 
 - dev 브랜치를 생성
 - [upstream](https://github.com/codesquad-members-2021/java-was)에는 dev 브랜치를 pull request 보낸다.
-- 우리들끼리는 branch를 만들고, dev로 pull request를 한다
+- 기능 별 브랜치에는 단순히 commit을 하고, dev branch에 pull request를 보낸다.
+- 기능 별 브랜치에 작업할 때는 pull을 하고 작업
 
 [GitHub flow](https://guides.github.com/introduction/flow/)
 
