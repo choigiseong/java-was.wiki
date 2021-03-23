@@ -14,3 +14,16 @@ HTTP 요청과 응답은 다음의 공통 구조를 가집니다.
 - 쿼리의 시작은 ?
 - 각 필드별 구분은 &
 - 필드와 값의 구분은 =
+
+## POST Method에서의 Content-Type
+ex)  
+
+    POST / HTTP/1.1
+    Host: foo.com
+    Content-Type: application/x-www-form-urlencoded
+    Content-Length: 13
+    
+    say=Hi&to=Mom
+
+say=Hi&to=Mom
+의 형태는 x-www-form-urlencoded 라 부른다.
