@@ -32,6 +32,8 @@ say=Hi&to=Mom
 
 [Cookies MDN](https://developer.mozilla.org/ko/docs/Web/HTTP/Cookies)
 
+[Set-Cookie MDN](https://developer.mozilla.org/ko/docs/Web/HTTP/Headers/Set-Cookie)
+
 cookie는 서버와 사용자의 웹 브라우저간, 보내는 데이터의 작은 조각.   
 
 일반적인 사용은 두 개의 요청이 같은 브라우저에서 왔는지 검사할 때 사용한다.  
