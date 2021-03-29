@@ -23,4 +23,4 @@ coco & k
 - [ ] 웹 클라이언트와 서버 사이에 쿠키를 전달하는 방법을 이해한다.(Set-Cookie, Cookie)
 - [ ] 멀티 쓰레드 프로그래밍을 이해한다.
 
-- [ ] 객체지향 생활 체조 공부
+- [ ] [객체지향 생활 체조](https://developerfarm.wordpress.com/2012/02/03/object_calisthenics_summary/) 공부
