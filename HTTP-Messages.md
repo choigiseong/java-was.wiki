@@ -48,3 +48,10 @@ cookie는 서버와 사용자의 웹 브라우저간, 보내는 데이터의 작
 
 Cookie에 여러가지 속성을 지정할 수 있습니다. Path는 Cookie가 있어야 하는 url을 의미하며, Expires나 Max-Age는 쿠키의 생존 시간을 의미합니다. 이 값이 없으면 클라이언트가 종료될 때까지 유지됩니다.
 
+
+## status Code
+
+https://developer.mozilla.org/ko/docs/Web/HTTP/Status  
+
+200 : ok 요청이 정상적으로 처리되었음을 의미합니다.   
+302 : Found 해당 페이지가 로케이션 헤더에 있는 url에 일시적으로 이동되었음을 의미합니다.  
