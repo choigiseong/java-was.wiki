@@ -16,6 +16,9 @@ HTTP 요청과 응답은 다음의 공통 구조를 가집니다.
 - 필드와 값의 구분은 =
 
 ## POST Method에서의 Content-Type
+
+[POST MDN](https://developer.mozilla.org/ko/docs/Web/HTTP/Methods/POST)
+
 ex)  
 
     POST / HTTP/1.1
@@ -27,6 +30,8 @@ ex)
 
 say=Hi&to=Mom
 의 형태는 x-www-form-urlencoded 라 부른다.
+
+그 외에 Content-Type은 임의의 형태로도 가능하다고 한다. 그렇다면 서버에서도 Content-Type에 따라서 데이터를 처리할 수 있어야 한다.
 
 ## Cookie 
 
